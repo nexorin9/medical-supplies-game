@@ -1,0 +1,41 @@
+# Node modules
+node_modules/
+
+# Environment variables
+.env
+
+# Logs
+logs/
+*.log
+
+# Data (optional - remove if you want to commit sample data)
+data/*.xlsx
+data/*.csv
+data/*.json
+
+# Cache and temp files
+__pycache__/
+*.pyc
+*.tmp
+.tmp/
+temp/
+tmp/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage and build artifacts
+coverage/
+dist/
+build/
+.nuxt/
+.next/
+
+# Score.json (round metadata)
+score.json
+
+# Test coverage
+.nyc_output/

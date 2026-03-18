@@ -1,0 +1,58 @@
+doctype html
+html(lang='zh-CN')
+  head
+    meta(charset='UTF-8')
+    meta(name='viewport', content='width=device-width, initial-scale=1.0')
+    title= title
+    link(rel='stylesheet', href='/css/main.css')
+    link(rel='stylesheet', href='https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css')
+    link(rel='stylesheet', href='https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css')
+  body
+    .container.mt-5
+      .row
+        .col-md-12
+          h1= title
+          p.text-muted 查看耗材的完整生命周期时间轴
+
+      .row.mt-4
+        .col-md-3
+          .card
+            .card-body
+              h5 耗材列表
+              ul.list-group#suppliesList
+                li.list-group-item item1 耗材1
+                li.list-group-item item2 耗材2
+                li.list-group-item item3 耗材3
+        .col-md-9
+          .card
+            .card-body
+              h5#storyTitle 耗材故事
+              canvas#timelineChart(width='400', height='200')
+              .timeline#timeline
+                .timeline-item
+                  .timeline-icon
+                    i.bi.bi-box-seam
+                  .timeline-content
+                    h6 入库
+                    p 耗材生产出厂，进入医院仓库
+                .timeline-item
+                  .timeline-icon
+                    i.bi.bi-employee
+                  .timeline-content
+                    h6 分配
+                    p 根据手术需求，耗材被分配到相关科室
+                .timeline-item
+                  .timeline-icon
+                    i.bi.bi-scissors
+                  .timeline-content
+                    h6 手术
+                    p 耗材在手术中被使用，这一刻是其"人生高光时刻"
+                .timeline-item
+                  .timeline-icon
+                    i.bi.bi-heart-pulse
+                  .timeline-content
+                    h6 随访
+                    p 手术后的数据记录与分析
+
+      script(src='https://cdn.jsdelivr.net/npm/chart.js')
+      script(src='/js/timeline.js')

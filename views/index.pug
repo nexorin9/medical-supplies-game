@@ -1,0 +1,64 @@
+doctype html
+html(lang='zh-CN')
+  head
+    meta(charset='UTF-8')
+    meta(name='viewport', content='width=device-width, initial-scale=1.0')
+    title= title
+    link(rel='stylesheet', href='/css/main.css')
+    link(rel='stylesheet', href='https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css')
+  body
+    .container.mt-5
+      .row
+        .col-md-12.text-center
+          h1.mb-4 耗材人生模拟游戏
+          p.lead 将医院高值耗材的出库记录转化为'人生故事'，用游戏化方式呈现耗材的完整生命周期
+
+      .row.mt-4
+        .col-md-4
+          .card.h-100
+            .card-body
+              .card-title.HEADING-2 选择耗材
+              p.text-muted 从列表中选择一个耗材，查看它的'人生故事'
+              a.btn.btn-primary.w-100(href='/stories') 查看耗材故事
+        .col-md-4
+          .card.h-100
+            .card-body
+              .card-title.HEADING-2 统计报告
+              p.text-muted 查看各科室耗材使用统计、周转率等指标
+              a.btn.btn-success.w-100(href='/stats') 查看统计报告
+        .col-md-4
+          .card.h-100
+            .card-body
+              .card-title.HEADING-2 项目介绍
+              p.text-muted 了解这个项目的创意和功能
+              a.btn.btn-info.w-100(href='https://github.com/your-project' target='_blank') 项目仓库
+
+      .row.mt-4
+        .col-md-12
+          .card
+            .card-body
+              .card-title.HEADING-2 热门耗材
+              p.text-muted 最近使用频率较高的耗材
+              table.table.table-hover
+                thead
+                  tr
+                    th ID
+                    th 耗材名称
+                    th 科室
+                    th 使用次数
+                tbody
+                  tr
+                    td S001
+                    td 心脏起搏器
+                    td 心内科
+                    td 15
+                  tr
+                    td S002
+                    td 人工关节
+                    td 骨科
+                    td 12
+                  tr
+                    td S003
+                    td 缝合器
+                    td 普外科
+                    td 10
